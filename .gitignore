@@ -1,0 +1,8 @@
+# Mac
+.DS_Store
+
+#Build
+expense
+
+# Data (optional)
+data/expenses.json
